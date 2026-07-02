@@ -47,3 +47,7 @@ open esimtools/esimtools.xcodeproj
 ## 技术栈
 
 SwiftUI · Combine · Giffgaff GraphQL API · OAuth 2.0 (PKCE)
+
+## 交流群
+
+有问题或建议,欢迎加入 Telegram 群:[t.me/esimtools](https://t.me/+BMNiJDL-Qjc5MDg1)
