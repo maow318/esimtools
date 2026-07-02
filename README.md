@@ -29,6 +29,15 @@
 - macOS 26.5 及以上
 - 一个有效的 Giffgaff 账户
 
+## 从源码构建
+
+```bash
+git clone https://github.com/maow318/esimtools.git
+open esimtools/esimtools.xcodeproj
+```
+
+用 Xcode 打开后直接 ⌘R 运行即可,无第三方依赖。
+
 ## 注意事项
 
 - 换卡会**立即停用当前 SIM 卡**,请确认后再操作
