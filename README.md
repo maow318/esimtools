@@ -26,17 +26,23 @@
 
 ## 系统要求
 
-- macOS 26.5 及以上
+- macOS 15.0 及以上
 - 一个有效的 Giffgaff 账户
 
 ## 从源码构建
 
 ```bash
 git clone https://github.com/maow318/esimtools.git
-open esimtools/esimtools.xcodeproj
+cd esimtools/esimtools
+cp GGConstants.example.swift GGConstants.swift
+cp GiffgaffClient.example.swift GiffgaffClient.swift
+cp SwapService.example.swift SwapService.swift
+open ../esimtools.xcodeproj
 ```
 
-用 Xcode 打开后直接 ⌘R 运行即可,无第三方依赖。
+出于隐私考虑,凭据与核心自动化逻辑未随仓库发布。请将上述三个 `*.example.swift`
+复制为对应的正式文件,并填入你自己的 `clientId` / `clientSecret` 以及网关交互实现,
+再用 Xcode ⌘R 运行。这三个正式文件已在 `.gitignore` 中忽略,不会被提交,无第三方依赖。
 
 ## 注意事项
 

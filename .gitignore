@@ -10,5 +10,7 @@ xcuserdata/
 # Claude Code local settings
 .claude/
 
-# 本地凭据(参照 GGConstants.example.swift 自行创建)
+# 本地凭据与核心自动化逻辑(参照对应 .example.swift 自行创建)
 esimtools/GGConstants.swift
+esimtools/GiffgaffClient.swift
+esimtools/SwapService.swift
